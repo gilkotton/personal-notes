@@ -65,4 +65,6 @@ nav:
     - Agentic Coding: Agentic_Coding.md
     - Lean: Lean.md
     - Molecular Diagnostics: Molecular_Diagnostics.md
+    - Data: Data.md
+    - SQL: SQL.md
     - Changelog: log.md

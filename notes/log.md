@@ -7,3 +7,4 @@ Append-only record of all operations.
 - 2026-12-24 — Website setup (template: spatialthoughts/personal-notes-website-template): added MkDocs config and deploy workflow, added Latest Finds to the index, added website steps to CLAUDE.md, and adjusted bullets so note counts are correct.
 - 2026-12-24 — Published the website: created GitHub repo gilkotton/personal-notes and enabled GitHub Pages.
 - 2026-12-24 — Ingested `raw/New_Notes.md` (now `processed/New_Notes_2026-12-24_2.md`): created [[Lean]] with 4 video notes (one repeated link merged); updated the index, Latest Finds and site menu.
+- 2026-12-26 — Ingested `raw/GeoPackage File Contents.pdf` (now in `processed/`): created [[Data]] (1 note) and [[SQL]] (related page); updated the index, Latest Finds and site menu.
