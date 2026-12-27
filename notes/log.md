@@ -9,3 +9,4 @@ Append-only record of all operations.
 - 2026-12-24 — Ingested `raw/New_Notes.md` (now `processed/New_Notes_2026-12-24_2.md`): created [[Lean]] with 4 video notes (one repeated link merged); updated the index, Latest Finds and site menu.
 - 2026-12-26 — Ingested `raw/GeoPackage File Contents.pdf` (now in `processed/`): created [[Data]] (1 note) and [[SQL]] (related page); updated the index, Latest Finds and site menu.
 - 2026-12-27 — Ingested `raw/New_Notes.md` (now `processed/New_Notes_2026-12-27.md`): created [[Rust]] (1 note); updated the index, Latest Finds and site menu.
+- 2026-12-27 — Ingested `raw/New_Notes.md` (now `processed/New_Notes_2026-12-27_2.md`): added GeoRust to [[Rust]]; updated Latest Finds.
