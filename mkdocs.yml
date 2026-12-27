@@ -67,4 +67,5 @@ nav:
     - Molecular Diagnostics: Molecular_Diagnostics.md
     - Data: Data.md
     - SQL: SQL.md
+    - Rust: Rust.md
     - Changelog: log.md
