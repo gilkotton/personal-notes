@@ -13,3 +13,4 @@ Append-only record of all operations.
 - 2027-01-01 — Ingested `raw/New_Notes.md` (now `processed/New_Notes_2027-01-01.md`): created [[Cartography]] (1 note, related [[Data]]); updated the index, Latest Finds and site menu.
 - 2027-01-01 — Ingested `raw/New_Notes.md` and `raw/Untitled.md` (now `processed/New_Notes_2027-01-01_2.md` and `processed/Untitled_2027-01-01.md`): both held the same video link, added once to [[Agentic_Coding]]; updated Latest Finds.
 - 2027-01-01 — Ingested `raw/Unreal vs. CDB.md` (now in `processed/`): same comparison already noted on [[Cartography]]; no new note added.
+- 2027-01-01 — Published the full comparison from `processed/Unreal vs. CDB.md` as [[Unreal_vs_CDB]] and linked it from [[Cartography]] and Latest Finds.
