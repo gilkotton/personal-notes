@@ -12,3 +12,4 @@ Append-only record of all operations.
 - 2026-12-27 — Ingested `raw/New_Notes.md` (now `processed/New_Notes_2026-12-27_2.md`): added GeoRust to [[Rust]]; updated Latest Finds.
 - 2027-01-01 — Ingested `raw/New_Notes.md` (now `processed/New_Notes_2027-01-01.md`): created [[Cartography]] (1 note, related [[Data]]); updated the index, Latest Finds and site menu.
 - 2027-01-01 — Ingested `raw/New_Notes.md` and `raw/Untitled.md` (now `processed/New_Notes_2027-01-01_2.md` and `processed/Untitled_2027-01-01.md`): both held the same video link, added once to [[Agentic_Coding]]; updated Latest Finds.
+- 2027-01-01 — Ingested `raw/Unreal vs. CDB.md` (now in `processed/`): same comparison already noted on [[Cartography]]; no new note added.
