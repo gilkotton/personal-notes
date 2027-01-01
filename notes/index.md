@@ -2,15 +2,16 @@
 
 ## Latest Finds
 
+- [CDB vs Unreal Terrain](Cartography.md): CDB vs Unreal for terrain: CDB is still needed for sensor simulation and multi-client use. [Keywords: `CDB` `Unreal Engine` `terrain database` `sensor simulation` `WGS-84`] — [More in Cartography](Cartography.md)
 - [GeoRust](https://georust.org/): Ecosystem of geospatial libraries written in Rust, including geo for geometry algorithms, bindings to GDAL, GEOS and PROJ, and geozero for reading and writing data. [Keywords: `GeoRust` `Rust` `geospatial` `GDAL` `GEOS` `PROJ`] — [More in Rust](Rust.md)
 - [GeoPackage File Contents](https://gemini.google.com/app/61bcdf0fb6b7124a): Gemini chat inspecting a GeoPackage of Karnataka layers and explaining how GeoPackage, an OGC standard built on SQLite 3, differs from plain SQLite. [Keywords: `GeoPackage` `SQLite` `OGC` `spatial index` `GIS data format`] — [More in Data](Data.md)
-- [Lean for Scientists and Engineers, Summer 2024, Lecture 1](https://www.youtube.com/watch?v=s9Dyiu4S4vA): Tyler Josephson opens a roughly 22-hour series on Lean 4 for non-mathematicians, covering proofs, functional programming and provably correct scientific computing. [Keywords: `Lean 4` `formal verification` `scientific computing` `course` `Tyler Josephson`] — [More in Lean](Lean.md)
 
 ## Topics
 
 Table of contents of all the notes pages.
 
 - [[Agentic_Coding]]: Building and working with AI agents.
+- [[Cartography]]: Mapping, terrain data and geospatial representation.
 - [[Data]]: Data formats, storage and management.
 - [[Deep_Learning]]: Neural network methods, including efficient transformer inference.
 - [[Lean]]: Lean 4 programming language and proof assistant.
